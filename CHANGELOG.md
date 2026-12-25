@@ -1,5 +1,11 @@
 # Changes in Cutline
 
+## 2.1 (2026-12-25)
+
+- A clip no longer freezes when you click or drag on its timeline while it plays.
+- The picture in the editor no longer stays frozen when you pause and play again.
+- The keys **,** and **.** work again and go exactly one picture back or on.
+
 ## 2.0 (2026-12-25)
 
 - The captions of a Short stand in the blurred part below the picture. **On the picture** puts them back where they were.
