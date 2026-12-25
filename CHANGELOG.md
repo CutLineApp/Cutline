@@ -1,5 +1,12 @@
 # Changes in Cutline
 
+## 2.2 (2026-12-25)
+
+- A clip in the gallery shows a pen while the mouse is over it: click it to give the clip another name, or press **F2**.
+- Next to the pen, a folder button shows the clip's file in its folder.
+- The top of the gallery shows the folder with all your clips. A click opens it.
+- In the capture panel, only the clip under the mouse lights up, not its twin in the gallery beside it.
+
 ## 2.1 (2026-12-25)
 
 - A clip no longer freezes when you click or drag on its timeline while it plays.
