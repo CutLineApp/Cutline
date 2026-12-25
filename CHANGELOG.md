@@ -1,5 +1,11 @@
 # Changes in Cutline
 
+## 2.3 (2026-12-25)
+
+- The screenshot tool has a **Link** button (**Ctrl+D**): it uploads the picture and copies a link to it, and no file stays on your PC.
+- The pictures go to qu.ax, without an account. In the settings you choose how long the links work: 1 day to 1 year, or for good.
+- Without internet, the picture itself is copied instead, so it is never lost.
+
 ## 2.2 (2026-12-25)
 
 - A clip in the gallery shows a pen while the mouse is over it: click it to give the clip another name, or press **F2**.
