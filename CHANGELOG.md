@@ -1,5 +1,10 @@
 # Changes in Cutline
 
+## 2.0 (2026-12-25)
+
+- The captions of a Short stand in the blurred part below the picture. **On the picture** puts them back where they were.
+- The text of the screenshot tool and of the messages is sharp, also on displays without scaling, and in the font of the rest of Cutline.
+
 ## 1.9 (2026-12-25)
 
 - Cutline now updates itself on every PC. It no longer needs a GitHub login for that.
