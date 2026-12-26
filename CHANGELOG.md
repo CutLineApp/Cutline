@@ -1,5 +1,13 @@
 # Changes in Cutline
 
+## 2.5 (2026-12-26)
+
+- **Download** is new in the bar at the side: paste the link of a video from YouTube, TikTok, Instagram, X or Facebook, and choose **Video** or **Audio**.
+- Cutline shows what the link leads to, with its picture, its length and how large each quality is. The best one is chosen already.
+- **Compressed** makes a video about half as large, and it still looks good.
+- What you download is in the gallery, where you can play, cut and edit it, or drag it into another app. Sound can be saved as MP3, M4A or WAV.
+- Nothing of this uses the internet before you paste a link.
+
 ## 2.4 (2026-12-26)
 
 - The editor can do much more: mouse tools, color wheels and curves, looks and effects, shapes, sound tools, helpers and more kinds of files to export.
