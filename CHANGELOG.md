@@ -1,5 +1,58 @@
 # Changes in Cutline
 
+## 2.4 (2026-12-26)
+
+- The editor can do much more: mouse tools, color wheels and curves, looks and effects, shapes, sound tools, helpers and more kinds of files to export.
+- Right-click anything, or press **Ctrl+P** and write what you want to do.
+- Your projects open as they were.
+
+**Cutting**
+
+- Mouse tools beside the timeline: cut where you click (**C**), slip (**Y**), slide (**U**), roll a cut (**B**) and stretch the speed (**R**). **V** goes back to choosing and moving.
+- **J**, **K** and **L** play backwards, stop and play on, faster with every press. Looping a marked range is now **Ctrl+L**.
+- **Shift+Delete** removes a clip and closes the gap, **E** moves the closest cut to the playhead, **Ctrl+Shift+K** cuts every track.
+- **Ctrl+drag** copies a clip. **Alt** with the arrow keys moves one by a frame, or to another track.
+- Clips can be grouped, named, colored and switched off. Tracks can be locked, hidden and heard alone.
+- Double-click a file in the library to look at it first and put only a part of it into the video.
+- **Switch between cameras**: put videos of the same moment together, such as your game and your camera. Cutline lines them up by their sound, shows all of them below the preview, and the keys **1** to **9** switch while it plays.
+- **A project inside another one**: make one clip out of several with a right click, or add another project. A double click opens what is in it, and changes there are seen here.
+- **Paste and make room**, and **Paste only the look or sound** for choosing what is taken over from the copied clip.
+- **All steps** (**Ctrl+H**) lists every edit; a click goes back to it.
+
+**Picture**
+
+- Sliders for highlights, shadows, whites, blacks, vibrance and hue, three color wheels, and curves.
+- 16 looks with a picture of each, and LUT files.
+- **Follow something in the video**: draw a box around a player or a car, and a text or picture stays with it. It can grow and shrink with it too.
+- Effects and the strength of the colors can change over time, with keyframes.
+- Effects: blur, motion blur, sharpen, glow, film grain, pixelate, color split, mirror, posterize, camera shake, and a green screen whose color you pick in the preview.
+- Shapes cut the picture to a circle, a star and more, with a border and a shadow. Blending, turning, mirroring and opacity.
+- Adjustment layers change everything below them. Colors and shapes can be added as clips of their own.
+- Clips come and go with 10 movements, there are 16 transitions, and turning can be animated too.
+- Speeds from 0.1× to 10×.
+
+**Sound**
+
+- Bass, middle, treble, balance, echo, evening out, less rumble, and the left or right side for both ears.
+- The volume line on a clip: drag it, or **Ctrl+click** it for points. **[** and **]** make a clip quieter or louder.
+- Record your voice while the video plays (**Shift+R**).
+- A loudness meter beside the preview.
+
+**Helpers**
+
+- **Improve the colors**, **Set a good volume**, **Steady a shaky video**, **Cut at scene changes** and **Mark the beats of the music**.
+- **Find a command** (**Ctrl+P**): write what you want to do.
+- Every shortcut can be changed, and Cutline tells you if a key is already taken.
+- Scopes for light and color, guides over the preview, and zooming into it.
+- All markers in one list, which can be copied as chapters for YouTube.
+
+**Export and recording**
+
+- A slider for the **bitrate**, with how many MB or GB the file will have below it. It tells you what is recommended, and when a video may look blurry. The settings for recordings have one too.
+- The export window is shorter: what only few people need is under **More settings**.
+- GIF, MP3 and WAV besides MP4, with a preset for a GIF under 10 MB and one for only the sound.
+- Your own name, folder, size and frame rate up to 120. Your own settings are there again the next time.
+
 ## 2.3 (2026-12-25)
 
 - The screenshot tool has a **Link** button (**Ctrl+D**): it uploads the picture and copies a link to it, and no file stays on your PC.
