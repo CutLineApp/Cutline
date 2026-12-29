@@ -1,5 +1,9 @@
 # Changes in Cutline
 
+## 2.6 (2026-12-29)
+
+- When only audio remains on the editor timeline, you can play it and use **Export audio** to save an MP3 or WAV.
+
 ## 2.5 (2026-12-26)
 
 - **Download** is new in the bar at the side: paste the link of a video from YouTube, TikTok, Instagram, X or Facebook, and choose **Video** or **Audio**.
