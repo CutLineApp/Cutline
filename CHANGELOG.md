@@ -1,5 +1,11 @@
 # Changes in Cutline
 
+## 2.7 (2026-12-31)
+
+- **Compress replays** is new in the settings, under **Instant Replay**: each replay gets about half as large right after you save it, and it still looks good.
+- It happens in the background, and you can watch, cut and send the replay meanwhile. The gallery shows how far it is.
+- Some videos from YouTube could not be downloaded. They can be now.
+
 ## 2.6 (2026-12-29)
 
 - When only audio remains on the editor timeline, you can play it and use **Export audio** to save an MP3 or WAV.
